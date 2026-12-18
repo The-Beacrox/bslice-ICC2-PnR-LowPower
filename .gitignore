@@ -1,0 +1,32 @@
+# ===== .gitignore mau cho repo ICC2 / SAED32 =====
+# Thu vien & cong nghe (PDK/EDK SAED32 - Synopsys University Program): KHONG dang
+*.db
+*.lib
+*.ndm
+*.tf
+*.tluplus
+*.itf
+*.lef
+*.gds
+*.gds.gz
+*.oas
+*.rs
+ref/
+CLIBs/
+# Du lieu khoa hoc / workshop (netlist, UPF, SDC, DEF cua ORCA/bslice) va RM Synopsys
+Data_In/
+rm_setup/
+# Database va ket qua lon cua tool
+nlib/
+*.nlib/
+*.spef
+*.spef.gz
+z_icvDRC_run/
+*_run/
+work/
+# Log / file tam cua tool (co the chua duong dan ca nhan, thong tin license)
+*.log
+icc2_output.txt
+command.log
+*.svf
+.nfs*
